@@ -3,7 +3,7 @@
     int main(){
         char estado[30], nome[30], codigo[5];
         int ptur, pop;
-        float pib, area;
+        float pib, area, ppcap, denpop;
         printf("◘•Seja bem vindo ao Super Trunfo em C!•◘ \n");
         printf("Crie sua primeira carta inserindo as informações solicitadas abaixo: \n");
         printf("De um nome para seu estado: \n");
@@ -27,20 +27,25 @@
         printf("Defina a quantidade de pontos turísticos: \n");
         scanf(" %d", &ptur);
 
+        denpop = (float) (pop / area);  
+        ppcap = (float)(pib / pop);
+
         printf("\n--- Dados da carta 1 ---\n");
         printf("Estado: %s\n", estado);
         printf("Código: %s\n", codigo);
         printf("Cidade: %s\n", nome);
         printf("População: %d\n", pop);
-        printf("Área: %.3f km²\n", area);
-        printf("PIB: %.3f\n", pib);
+        printf("Área: %.2f km²\n", area);
+        printf("PIB: %.2f\n", pib);
         printf("Pontos turísticos: %d\n", ptur);
+        printf("PIB per capita: %.2f reais\n", ppcap );
+        printf("Densidade Populacional: %.2f hab/km²\n", denpop);        
         printf("-------------------------\n");
 
         printf("\nAgora crie sua segunda carta!\n");
         char estado2[30], nome2[30], codigo2[5];
         int ptur2, pop2;
-        float pib2, area2;
+        float pib2, area2, ppcap2, denpop2;
 
         printf("De um nome para seu estado: \n");
         scanf("%s", estado2);
@@ -63,14 +68,19 @@
         printf("Defina a quantidade de pontos turísticos: \n");
         scanf(" %d", &ptur2);
 
+        denpop2 = (float) (pop2 / area2);  
+        ppcap2 = (float)(pib2 / pop2);
+
         printf("\n--- Dados da carta 2 ---\n");
         printf("Estado: %s\n", estado2);
         printf("Código: %s\n", codigo2);
         printf("Cidade: %s\n", nome2);
         printf("População: %d\n", pop2);
-        printf("Área: %.3f km²\n", area2);
-        printf("PIB: %.3f\n", pib2);
+        printf("Área: %.2f km²\n", area2);
+        printf("PIB: %.2f\n", pib2);
         printf("Pontos turísticos: %d\n", ptur2);
+        printf("PIB per capita: %.2f reais\n", ppcap2 );
+        printf("Densidade Populacional: %.2f hab/km²\n", denpop2);
         printf("-------------------------\n");
 
         printf("\nParabéns, você concluiu o cadastro das cartas!\n");
